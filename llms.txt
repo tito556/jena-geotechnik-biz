@@ -1,0 +1,46 @@
+# Geotechnik — Jena
+
+> Geotechnical engineering services in Jena, Deutschland.
+
+## Services
+- [Anker](https://jena.geotechnik.biz/anker/)
+- [Atterberg Grenzen](https://jena.geotechnik.biz/atterberg-grenzen/)
+- [Aushub](https://jena.geotechnik.biz/aushub/)
+- [Bodenplatten](https://jena.geotechnik.biz/bodenplatten/)
+- [Bodenverbesserung](https://jena.geotechnik.biz/bodenverbesserung/)
+- [Boschungsstabilitat](https://jena.geotechnik.biz/boschungsstabilitat/)
+- [Cbr Strasse](https://jena.geotechnik.biz/cbr-strasse/)
+- [Flexibler Belag](https://jena.geotechnik.biz/flexibler-belag/)
+- [Fundamente](https://jena.geotechnik.biz/fundamente/)
+- [Geophysik](https://jena.geotechnik.biz/geophysik/)
+- [Grundungen](https://jena.geotechnik.biz/grundungen/)
+- [Hange](https://jena.geotechnik.biz/hange/)
+- [In Situ Durchlassigkeit](https://jena.geotechnik.biz/in-situ-durchlassigkeit/)
+- [Korngrossenanalyse](https://jena.geotechnik.biz/korngrossenanalyse/)
+- [Labor](https://jena.geotechnik.biz/labor/)
+- [Labor In Situ](https://jena.geotechnik.biz/labor-in-situ/)
+- [Masw](https://jena.geotechnik.biz/masw/)
+- [Plattendruckversuch](https://jena.geotechnik.biz/plattendruckversuch/)
+- [Ruttelverdichtung](https://jena.geotechnik.biz/ruttelverdichtung/)
+- [Sandkegel Dichte](https://jena.geotechnik.biz/sandkegel-dichte/)
+- [Schurfgruben](https://jena.geotechnik.biz/schurfgruben/)
+- [Seismik](https://jena.geotechnik.biz/seismik/)
+- [Seismische Mikrozonierung](https://jena.geotechnik.biz/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://jena.geotechnik.biz/seismische-refraktion/)
+- [Spt Bohrung](https://jena.geotechnik.biz/spt-bohrung/)
+- [Starrer Belag](https://jena.geotechnik.biz/starrer-belag/)
+- [Strassenbau](https://jena.geotechnik.biz/strassenbau/)
+- [Stutzmauern](https://jena.geotechnik.biz/stutzmauern/)
+- [Tiefe Aushube](https://jena.geotechnik.biz/tiefe-aushube/)
+- [Triaxialversuch](https://jena.geotechnik.biz/triaxialversuch/)
+- [Untersuchung](https://jena.geotechnik.biz/untersuchung/)
+- [Verflussigung](https://jena.geotechnik.biz/verflussigung/)
+- [Weichbodentunnel](https://jena.geotechnik.biz/weichbodentunnel/)
+- [Widerstand](https://jena.geotechnik.biz/widerstand/)
+
+## Contact
+- Website: https://jena.geotechnik.biz/
+
+## About
+This site provides geotechnical engineering services in Jena, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
